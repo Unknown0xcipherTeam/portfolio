@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unknown0xcipher — Portfólio</title>
+  <meta name="description" content="Portfólio de Unknown0xcipher — projetos autorais em C, C++, C#, Python, Luau e desenvolvimento web." />
+  <meta name="theme-color" content="#070a09" />
+  <meta property="og:title" content="Unknown0xcipher — Portfólio" />
+  <meta property="og:description" content="Projetos autorais em C, C++, C#, Python, Luau e web." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23070a09'/%3E%3Ctext x='50' y='66' font-family='monospace' font-size='40' font-weight='700' text-anchor='middle' fill='%239dff5f'%3E0x%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <a href="#top" class="logo" aria-label="Início">0x<span>.</span></a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Navegação principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#stack">Stack</a>
+      <a href="#trajetoria">Trajetória</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato" class="nav-cta">Contato</a>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top">
+      <div class="hero-inner">
+        <p class="eyebrow reveal"><span class="pulse-dot"></span> aberto a oportunidades</p>
+
+        <h1 class="reveal">
+          Unknown<br />
+          <span class="grad-text">0xcipher</span>
+        </h1>
+
+        <p class="hero-role reveal" aria-live="polite">
+          <span class="prompt">&gt;</span>
+          <span id="typed" class="typed"></span><span class="caret" aria-hidden="true"></span>
+        </p>
+
+        <p class="hero-desc reveal">
+          Desenvolvedor autoral. Construo scripts, sistemas e ferramentas —
+          do planejamento à entrega. Curiosidade de engenharia, mãos de artesão.
+        </p>
+
+        <div class="hero-actions reveal">
+          <a href="#projetos" class="btn btn-primary">
+            Ver projetos
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="https://github.com/Unknown0xcipherTeam" class="btn btn-ghost" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.41-5.25 5.69.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            GitHub
+          </a>
+        </div>
+
+        <ul class="hero-stats reveal">
+          <li><strong>6</strong><span>linguagens</span></li>
+          <li><strong>2024</strong><span>construindo desde</span></li>
+          <li><strong>12</strong><span>projetos autorais</span></li>
+        </ul>
+      </div>
+
+      <div class="hero-terminal reveal" aria-hidden="true">
+        <div class="term-bar">
+          <span class="term-dot red"></span>
+          <span class="term-dot yellow"></span>
+          <span class="term-dot green"></span>
+          <span class="term-title">0x@dev ~ %</span>
+        </div>
+        <div class="term-body">
+          <pre><span class="t-prompt">$</span> <span class="t-cmd">whoami</span>
+<span class="t-out">unknown0xcipher</span>
+<span class="t-prompt">$</span> <span class="t-cmd">cat stack.txt</span>
+<span class="t-out">C · C++ · C# · Python · Lua · Luau</span>
+<span class="t-prompt">$</span> <span class="t-cmd">./status --now</span>
+<span class="t-ok">● builder</span> <span class="t-out">desde 2024</span>
+<span class="t-ok">● aberto</span> <span class="t-out">a novos projetos</span>
+<span class="t-prompt">$</span> <span class="t-caret">▊</span></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SOBRE ================= -->
+    <section class="section" id="sobre">
+      <div class="section-head reveal">
+        <span class="section-num">01</span>
+        <h2>Sobre</h2>
+        <span class="section-line"></span>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            Escrevo código porque gosto de entender como as coisas funcionam por dentro.
+            Transformo essa curiosidade em <strong>projetos reais</strong>: scripts,
+            sistemas e ferramentas que resolvem problemas de verdade.
+          </p>
+          <p>
+            Trabalho de ponta a ponta — planejamento, desenvolvimento, testes e entrega.
+            Cada projeto deste portfólio é autoral, open source e vem com README,
+            instruções de execução e código completo.
+          </p>
+          <p>
+            Gosto de baixo nível e de interfaces limpas na mesma medida: da alocação de
+            memória em C ao pixel de um editor no navegador. Aprender rápido é o padrão.
+          </p>
+
+          <ul class="about-tags">
+            <li>Proativo</li>
+            <li>Aprendizado rápido</li>
+            <li>Trabalho em equipe</li>
+            <li>Comunicação clara</li>
+            <li>Compromisso com prazos</li>
+          </ul>
+        </div>
+
+        <aside class="about-card reveal">
+          <div class="about-card-head">
+            <span class="dot-live"></span> perfil
+          </div>
+          <dl>
+            <div><dt>Handle</dt><dd>Unknown0xcipher</dd></div>
+            <div><dt>Foco</dt><dd>Desenvolvimento &amp; Sistemas</dd></div>
+            <div><dt>Stack</dt><dd>C · C++ · C# · Python · Luau · Web</dd></div>
+            <div><dt>Idiomas</dt><dd>Português · Inglês técnico · Espanhol básico</dd></div>
+            <div><dt>Status</dt><dd class="ok">Disponível</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= STACK ================= -->
+    <section class="section" id="stack">
+      <div class="section-head reveal">
+        <span class="section-num">02</span>
+        <h2>Stack &amp; habilidades</h2>
+        <span class="section-line"></span>
+      </div>
+
+      <div class="stack-grid">
+        <article class="stack-card reveal">
+          <h3><span class="stack-icon">⌘</span> Linguagens</h3>
+          <ul class="chips">
+            <li>C</li><li>C++</li><li>C#</li><li>Python</li><li>Lua</li><li>Luau</li>
+          </ul>
+          <p>Lógica, estruturas de dados, automação, ferramentas e jogos.</p>
+        </article>
+
+        <article class="stack-card reveal">
+          <h3><span class="stack-icon">◧</span> Web</h3>
+          <ul class="chips">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsivo</li>
+          </ul>
+          <p>Sites, portfólios e ferramentas que rodam direto no navegador.</p>
+        </article>
+
+        <article class="stack-card reveal">
+          <h3><span class="stack-icon">⚙</span> Sistemas</h3>
+          <ul class="chips">
+            <li>Montagem</li><li>Manutenção</li><li>Otimização</li><li>Bloatware</li>
+          </ul>
+          <p>Diagnóstico, instalação de programas e limpeza de sistemas lentos.</p>
+        </article>
+
+        <article class="stack-card reveal">
+          <h3><span class="stack-icon">▤</span> Ferramentas</h3>
+          <ul class="chips">
+            <li>Git</li><li>GitHub</li><li>VS Code</li><li>Microsoft 365</li>
+          </ul>
+          <p>Controle de versão, editor e rotina completa de escritório.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= TRAJETÓRIA ================= -->
+    <section class="section" id="trajetoria">
+      <div class="section-head reveal">
+        <span class="section-num">03</span>
+        <h2>Trajetória</h2>
+        <span class="section-line"></span>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-meta">2025 — 2026</div>
+          <h3>Desenvolvimento sob demanda</h3>
+          <p>Scripts e sistemas construídos para necessidades específicas.</p>
+          <ul>
+            <li>Levantamento de requisitos e definição de escopo.</li>
+            <li>Entrega de soluções personalizadas dentro do prazo.</li>
+            <li>Suporte e ajustes após a entrega.</li>
+          </ul>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-meta">2024 — 2026</div>
+          <h3>Projetos autorais</h3>
+          <p>Criação, administração e publicação de projetos próprios de programação.</p>
+          <ul>
+            <li>Planejamento, desenvolvimento, divulgação e atendimento.</li>
+            <li>Comunicação direta para entender pedidos e combinar prazos.</li>
+            <li>Gestão do projeto do início ao fim, com foco em qualidade.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= PROJETOS ================= -->
+    <section class="section" id="projetos">
+      <div class="section-head reveal">
+        <span class="section-num">04</span>
+        <h2>Projetos</h2>
+        <span class="section-line"></span>
+      </div>
+
+      <p class="section-sub reveal">
+        Doze projetos autorais, dois por linguagem. Código completo, README e instruções de execução em cada repositório.
+      </p>
+
+      <div class="projects-grid">
+        <a class="project-card reveal" href="https://github.com/Unknown0xcipherTeam/netscope" target="_blank" rel="noopener">
+          <div class="project-top">
+            <span class="project-index">01</span>
+            <span class="project-lang"><i style="background:#3572A5"></i>Python</span>
+          </div>
+          <h3>NetScope</h3>
+          <p>Scanner de portas TCP assíncrono, sem dependências. Varredura em massa, banner grabbing e saída em tabela ou JSON.</p>
+          <div class="project-tags"><span>asyncio</span><span>redes</span><span>CLI</span></div>
+          <span class="project-link">ver código <span class="arrow">↗</span></span>
+        </a>
+
+        <a class="project-card reveal" href="https://github.com/Unknown0xcipherTeam/snakepp" target="_blank" rel="noopener">
+          <div class="project-top">
+            <span class="project-index">02</span>
+            <span class="project-lang"><i style="background:#f34b7d"></i>C++</span>
+          </div>
+          <h3>Snake++</h3>
+          <p>Jogo da cobrinha no terminal, sem bibliotecas externas. Renderização ANSI, velocidade progressiva e placar.</p>
+          <div class="project-tags"><span>terminal</span><span>game loop</span><span>ANSI</span></div>
+          <span class="project-link">ver código <span class="arrow">↗</span></span>
+        </a>
+
+        <a class="project-card reveal" href="https://github.com/Unknown0xcipherTeam/pixelforge" target="_blank" rel="noopener">
+          <div class="project-top">
+            <span class="project-index">03</span>
+            <span class="project-lang"><i style="background:#f1e05a"></i>JavaScript</span>
+          </div>
+          <h3>PixelForge</h3>
+          <p>Editor de pixel art no navegador. Lápis, borracha, balde, undo/redo, export PNG e salvamento automático local.</p>
+          <div class="project-tags"><span>canvas</span><span>UI</span><span>ferramenta</span></div>
+          <span class="project-link">ver código <span class="arrow">↗</span></span>
+        </a>
+
+        <a class="project-card reveal" href="https://github.com/Unknown0xcipherTeam/inventory-core" target="_blank" rel="noopener">
+          <div class="project-top">
+            <span class="project-index">04</span>
+            <span class="project-lang"><i style="background:#00a2ff"></i>Luau</span>
+          </div>
+          <h3>InventoryCore</h3>
+          <p>Sistema de inventário para Roblox. Slots, stack, limite de peso, equipar itens, eventos e serialização.</p>
+          <div class="project-tags"><span>Roblox</span><span>módulo</span><span>game systems</span></div>
+          <span class="project-link">ver código <span class="arrow">↗</span></span>
+        </a>
+
+        <a class="project-card reveal" href="https://github.com/Unknown0xcipherTeam/focustimer" target="_blank" rel="noopener">
+          <div class="project-top">
+            <span class="project-index">05</span>
+            <span class="project-lang"><i style="background:#178600"></i>C#</span>
+          </div>
+          <h3>FocusTimer</h3>
+          <p>Pomodoro no terminal. Ciclos configuráveis, pausa, barra de progresso e estatísticas persistentes em JSON.</p>
+          <div class="project-tags"><span>.NET</span><span>produtividade</span><span>CLI</span></div>
+          <span class="project-link">ver código <span class="arrow">↗</span></span>
+        </a>
+
+        <a class="project-card reveal" href="https://github.com/Unknown0xcipherTeam/bfi" target="_blank" rel="noopener">
+          <div class="project-top">
+            <span class="project-index">06</span>
+            <span class="project-lang"><i style="background:#555555"></i>C</span>
+          </div>
+          <h3>BFI</h3>
+          <p>Interpretador de Brainfuck em C. Tabela de saltos pré-compilada, limite de passos e execução de arquivo ou expressão.</p>
+          <div class="project-tags"><span>interpretador</span><span>parsing</span><span>baixo nível</span></div>
+          <span class="project-link">ver código <span class="arrow">↗</span></span>
+        </a>
+
+        <a class="project-card reveal" href="https://github.com/Unknown0xcipherTeam/chipforge" target="_blank" rel="noopener">
+          <div class="project-top">
+            <span class="project-index">07</span>
+            <span class="project-lang"><i style="background:#3572A5"></i>Python</span>
+          </div>
+          <h3>ChipForge</h3>
+          <p>Sintetizador chiptune em Python puro. Partitura de texto vira WAV mono de 16 bits, com ondas, envelopes e bateria sintetizada.</p>
+          <div class="project-tags"><span>áudio</span><span>DSP</span><span>CLI</span></div>
+          <span class="project-link">ver código <span class="arrow">↗</span></span>
+        </a>
+
+        <a class="project-card reveal" href="https://github.com/Unknown0xcipherTeam/raycaster" target="_blank" rel="noopener">
+          <div class="project-top">
+            <span class="project-index">08</span>
+            <span class="project-lang"><i style="background:#f34b7d"></i>C++</span>
+          </div>
+          <h3>Raycaster</h3>
+          <p>Renderizador 3D no terminal. DDA sobre um mapa, cores RGB por ANSI, minimapa e movimentação em tempo real.</p>
+          <div class="project-tags"><span>raycasting</span><span>gráficos</span><span>terminal</span></div>
+          <span class="project-link">ver código <span class="arrow">↗</span></span>
+        </a>
+
+        <a class="project-card reveal" href="https://github.com/Unknown0xcipherTeam/mazeforge" target="_blank" rel="noopener">
+          <div class="project-top">
+            <span class="project-index">09</span>
+            <span class="project-lang"><i style="background:#f1e05a"></i>JavaScript</span>
+          </div>
+          <h3>MazeForge</h3>
+          <p>Gerador e solucionador de labirintos. Três algoritmos de geração, solução por BFS e desenho em canvas.</p>
+          <div class="project-tags"><span>canvas</span><span>algoritmos</span><span>UI</span></div>
+          <span class="project-link">ver código <span class="arrow">↗</span></span>
+        </a>
+
+        <a class="project-card reveal" href="https://github.com/Unknown0xcipherTeam/dialogue-core" target="_blank" rel="noopener">
+          <div class="project-top">
+            <span class="project-index">10</span>
+            <span class="project-lang"><i style="background:#00a2ff"></i>Luau</span>
+          </div>
+          <h3>DialogueCore</h3>
+          <p>Motor de diálogo para Roblox. Grafo de nós, escolhas condicionais, variáveis, efeitos, eventos e serialização.</p>
+          <div class="project-tags"><span>Roblox</span><span>módulo</span><span>narrativa</span></div>
+          <span class="project-link">ver código <span class="arrow">↗</span></span>
+        </a>
+
+        <a class="project-card reveal" href="https://github.com/Unknown0xcipherTeam/dupefinder" target="_blank" rel="noopener">
+          <div class="project-top">
+            <span class="project-index">11</span>
+            <span class="project-lang"><i style="background:#178600"></i>C#</span>
+          </div>
+          <h3>DupeFinder</h3>
+          <p>Localizador de arquivos duplicados. Agrupa por tamanho, confirma por SHA-256 e remove cópias com segurança.</p>
+          <div class="project-tags"><span>.NET</span><span>hashing</span><span>CLI</span></div>
+          <span class="project-link">ver código <span class="arrow">↗</span></span>
+        </a>
+
+        <a class="project-card reveal" href="https://github.com/Unknown0xcipherTeam/memforge" target="_blank" rel="noopener">
+          <div class="project-top">
+            <span class="project-index">12</span>
+            <span class="project-lang"><i style="background:#555555"></i>C</span>
+          </div>
+          <h3>memforge</h3>
+          <p>Alocador de arena em C. Lista implícita, boundary tags, split, coalescência, alinhamento de 16 bytes e verificação de integridade.</p>
+          <div class="project-tags"><span>memória</span><span>alocador</span><span>baixo nível</span></div>
+          <span class="project-link">ver código <span class="arrow">↗</span></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ================= CONTATO ================= -->
+    <section class="section contact" id="contato">
+      <div class="contact-inner reveal">
+        <p class="eyebrow"><span class="pulse-dot"></span> aberto a oportunidades</p>
+        <h2>Vamos construir<br /><span class="grad-text">algo juntos.</span></h2>
+        <p class="contact-desc">
+          Todo contato acontece pelo GitHub. Abra uma issue, mande uma mensagem
+          ou acompanhe os repositórios — sem dados pessoais expostos.
+        </p>
+
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="https://github.com/Unknown0xcipherTeam" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.41-5.25 5.69.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            github.com/Unknown0xcipherTeam
+          </a>
+        </div>
+
+        <ul class="contact-links">
+          <li><a href="https://github.com/Unknown0xcipherTeam" target="_blank" rel="noopener">Perfil <span>↗</span></a></li>
+          <li><a href="https://github.com/Unknown0xcipherTeam?tab=repositories" target="_blank" rel="noopener">Repositórios <span>↗</span></a></li>
+          <li><a href="https://github.com/Unknown0xcipherTeam/portfolio/issues/new" target="_blank" rel="noopener">Abrir issue <span>↗</span></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-logo">0x<span>.</span></span>
+      <p>© <span id="year">2026</span> Unknown0xcipher — projetos autorais.</p>
+      <a href="#top" class="back-top">voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
